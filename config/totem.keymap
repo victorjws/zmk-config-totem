@@ -179,9 +179,9 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-              &bt BT_SEL 3  &kp PRINTSCREEN  &kp C_PREVIOUS    &kp C_VOLUME_UP    &kp C_BRIGHTNESS_INC    &kp F15  &kp F7  &kp F8  &kp F9  &kp F12
+              &bt BT_CLR    &kp PRINTSCREEN  &kp C_PREVIOUS    &kp C_VOLUME_UP    &kp C_BRIGHTNESS_INC    &kp F15  &kp F7  &kp F8  &kp F9  &kp F12
               &bt BT_SEL 2  &bt BT_SEL 0     &kp C_PLAY_PAUSE  &kp C_VOLUME_DOWN  &kp C_BRIGHTNESS_DEC    &kp F14  &kp F4  &kp F5  &kp F6  &kp F11
-&out OUT_TOG  &bt BT_SEL 4  &bt BT_SEL 1     &kp C_NEXT        &kp C_MUTE         &kp K_WWW               &kp F13  &kp F1  &kp F2  &kp F3  &kp F10  &kp LANGUAGE_2
+&out OUT_TOG  &bt BT_SEL 3  &bt BT_SEL 1     &kp C_NEXT        &kp C_MUTE         &kp K_WWW               &kp F13  &kp F1  &kp F2  &kp F3  &kp F10  &kp LANGUAGE_2
                                              &trans            &trans             &trans                  &trans   &trans  &trans
             >;
         };
